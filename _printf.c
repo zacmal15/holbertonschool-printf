@@ -69,8 +69,8 @@ int _printf(const char *format, ...)
 			count += func(args);
 		else
 		{
-			va_end(args);
-			return (-1);
+			count += _putchar('%');
+			count += _putchar(format[i]);
 		}
 
 		i++;
