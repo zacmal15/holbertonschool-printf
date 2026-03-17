@@ -51,3 +51,17 @@ int print_percent(va_list args)
 
 	return (_putchar('%'));
 }
+
+/**
+ * print_int - prints int
+ * @args: arg list
+ *
+ * Return: number of chars printed
+ */
+int print_int(va_list args)
+{
+	int n;
+
+	n = va_arg(args, int);
+	return (print_number(n));
+}
